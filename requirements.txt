@@ -1,0 +1,6 @@
+# Statistics, figures and the 2-D replica (tested with Python 3.11).
+numpy==1.26.4
+scipy==1.11.4
+pandas==2.1.4
+matplotlib==3.8.4
+# The CARLA-Air runs also need the `carla` and `airsim` packages that ship with CARLA-Air.

@@ -1,0 +1,19 @@
+variant,route,tag,measure,n,spearman,p
+V1,left,,scene-wide information gain,1500,0.29656900891748333,7.795925962291939e-32
+V1,left,,scene-wide information gain (method means),10,0.6261427099904666,0.05277824501366533
+V1,left,,lane-graph information gain,1500,0.6388101695504661,8.593694438472831e-173
+V1,left,,lane-graph information gain (method means),10,0.7659609850368815,0.00978703990340832
+V1,left,,task-relevant phantom cells,1500,0.5925962792665809,6.709722915687911e-143
+V1,left,,task-relevant phantom cells (method means),10,0.6990913752320743,0.024470990757150354
+V2,left,,scene-wide information gain,1500,0.22274073292088903,2.560051560813032e-18
+V2,left,,scene-wide information gain (method means),10,0.5106406566912542,0.13150199306594584
+V2,left,,lane-graph information gain,1500,0.5403843287442435,1.7726610758452717e-114
+V2,left,,lane-graph information gain (method means),10,0.8753839828992931,0.000905325828257936
+V2,left,,task-relevant phantom cells,1500,0.4812768734425137,8.39613827729385e-88
+V2,left,,task-relevant phantom cells (method means),10,0.8510677611520905,0.0017911300301950417
+V3,left,,scene-wide information gain,1500,0.04558421116439008,0.07757812565160006
+V3,left,,scene-wide information gain (method means),10,0.4085441803237998,0.24112956358950674
+V3,left,,lane-graph information gain,1500,0.26939695945030806,2.3551171001498696e-26
+V3,left,,lane-graph information gain (method means),10,0.6524511536514415,0.040874330741456556
+V3,left,,task-relevant phantom cells,1500,0.39568349534254116,2.1267434348876758e-57
+V3,left,,task-relevant phantom cells (method means),10,0.8353813836471727,0.002620705797353036

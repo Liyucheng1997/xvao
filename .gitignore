@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+# working folders written by the scripts (the tracked snapshot is experiments/r1_final/data/)
+experiments/r1_final/results/
+experiments/r1_final/analysis/
+experiments/r1_final/logs/
+experiments/r1_final/figures/*.pkl
